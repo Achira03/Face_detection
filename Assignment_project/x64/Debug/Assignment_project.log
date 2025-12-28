@@ -1,0 +1,64 @@
+﻿  Form1.cpp
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244: 'argument': conversion from 'double' to '_Tp', possible loss of data
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:         with
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:         [
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:             _Tp=int
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:         ]
+  (compiling source file 'Form1.cpp')
+  
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244: 'argument': conversion from 'double' to '_Tp', possible loss of data
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:         with
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:         [
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:             _Tp=int
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:         ]
+  (compiling source file 'Form1.cpp')
+  
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244: 'argument': conversion from 'double' to '_Tp', possible loss of data
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:         with
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:         [
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:             _Tp=int
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:         ]
+  (compiling source file 'Form1.cpp')
+  
+  Source.cpp
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244: 'argument': conversion from 'double' to '_Tp', possible loss of data
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:         with
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:         [
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:             _Tp=int
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(325,41): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+  
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244: 'argument': conversion from 'double' to '_Tp', possible loss of data
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:         with
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:         [
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:             _Tp=int
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(323,36): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+  
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244: 'argument': conversion from 'double' to '_Tp', possible loss of data
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:         with
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:         [
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:             _Tp=int
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Form1.h(339,78): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+  
+C:\Users\ASUS\source\repos\Assignment_project\Assignment_project\Source.cpp(9,6): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+  Generating Code...
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(113,1): warning C4793: 'cv::cuda::GpuMat::GpuMat': function compiled as native:
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(113,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(511,1): warning C4793: 'cv::cuda::HostMem::HostMem': function compiled as native:
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(511,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(205,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(205,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(206,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(206,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(113,1): warning C4793: 'cv::cuda::GpuMat::GpuMat': function compiled as native:
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(113,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(511,1): warning C4793: 'cv::cuda::HostMem::HostMem': function compiled as native:
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(511,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(205,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(205,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(206,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(206,1): warning C4793: 	Found an intrinsic not supported in managed code
+  Form1.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Assignment_project.vcxproj -> C:\Users\ASUS\source\repos\Assignment_project\x64\Debug\Assignment_project.exe
